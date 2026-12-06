@@ -1,0 +1,201 @@
+order_id,order_date,customer_id,product,category,quantity,unit_price_inr,discount_percent,payment_method,region,order_status,shipping_days
+ORD0016,2025-01-06,CUST035,USB-C Cable,Electronics,1,299,20,Debit Card,North,Cancelled,
+ORD0088,2025-01-09,CUST032,Desk Lamp,Home & Kitchen,1,899,5,Debit Card,Central,Delivered,7.0
+ORD0188,2025-01-10,CUST044,Notebook Set,Stationery,3,249,5,Cash on Delivery,South,Delivered,4.0
+ORD0001,2025-01-13,CUST014,Keyboard,Electronics,3,1299,0,Net Banking,North,Delivered,3.0
+ORD0050,2025-01-13,CUST009,Water Bottle,Home & Kitchen,2,399,10,Debit Card,East,Delivered,5.0
+ORD0105,2025-01-14,CUST035,Coffee Maker,Home & Kitchen,1,2499,0,Net Banking,North,Returned,1.0
+ORD0079,2025-01-14,CUST051,Running Shoes,Fashion,3,2799,15,Credit Card,North,Returned,7.0
+ORD0025,2025-01-17,CUST031,Keyboard,Electronics,3,1299,0,Debit Card,West,Cancelled,
+ORD0011,2025-01-17,CUST028,Water Bottle,Home & Kitchen,3,399,10,Net Banking,East,Delivered,2.0
+ORD0049,2025-01-20,CUST045,Backpack,Accessories,4,1499,0,Debit Card,South,Delivered,8.0
+ORD0052,2025-01-20,CUST041,Coffee Maker,Home & Kitchen,1,2499,15,Cash on Delivery,Central,Shipped,3.0
+ORD0183,2025-01-21,CUST021,Headphones,Electronics,2,1999,20,Debit Card,East,Shipped,4.0
+ORD0006,2025-01-23,CUST011,Coffee Maker,Home & Kitchen,4,2499,15,Net Banking,East,Delivered,7.0
+ORD0110,2025-01-28,CUST057,Backpack,Accessories,2,1499,15,UPI,South,Delivered,8.0
+ORD0028,2025-01-28,CUST044,Desk Lamp,Home & Kitchen,1,899,0,UPI,South,Shipped,6.0
+ORD0149,2025-02-02,CUST014,Keyboard,Electronics,4,1299,10,Cash on Delivery,Central,Delivered,9.0
+ORD0015,2025-02-02,CUST060,Running Shoes,Fashion,4,2799,10,Net Banking,East,Cancelled,
+ORD0095,2025-02-03,CUST020,Keyboard,Electronics,4,1299,10,Credit Card,Central,Delivered,1.0
+ORD0178,2025-02-04,CUST036,Desk Lamp,Home & Kitchen,4,899,10,Net Banking,North,Returned,5.0
+ORD0101,2025-02-06,CUST055,Desk Lamp,Home & Kitchen,2,899,5,UPI,Central,Returned,4.0
+ORD0045,2025-02-08,CUST019,Keyboard,Electronics,2,1299,15,Cash on Delivery,South,Delivered,6.0
+ORD0030,2025-02-08,CUST002,Water Bottle,Home & Kitchen,4,399,15,UPI,South,Delivered,1.0
+ORD0180,2025-02-09,CUST065,Coffee Maker,Home & Kitchen,1,2499,15,Cash on Delivery,West,Cancelled,
+ORD0096,2025-02-13,CUST054,Coffee Maker,Home & Kitchen,2,2499,0,Net Banking,Central,Cancelled,
+ORD0165,2025-02-13,CUST011,Running Shoes,Fashion,1,2799,0,Debit Card,West,Delivered,1.0
+ORD0173,2025-02-15,CUST052,Notebook Set,Stationery,4,249,0,Net Banking,North,Delivered,7.0
+ORD0107,2025-02-16,CUST042,Desk Lamp,Home & Kitchen,4,899,5,UPI,South,Shipped,3.0
+ORD0196,2025-02-16,CUST054,Backpack,Accessories,2,1499,10,UPI,West,Delivered,1.0
+ORD0039,2025-02-21,CUST034,Running Shoes,Fashion,1,2799,15,Credit Card,East,Delivered,9.0
+ORD0053,2025-03-01,CUST006,USB-C Cable,Electronics,4,299,15,Cash on Delivery,North,Delivered,5.0
+ORD0137,2025-03-05,CUST049,USB-C Cable,Electronics,4,299,5,Debit Card,North,Returned,5.0
+ORD0195,2025-03-05,CUST058,USB-C Cable,Electronics,3,299,0,Net Banking,South,Delivered,5.0
+ORD0145,2025-03-06,CUST027,Water Bottle,Home & Kitchen,5,399,0,Net Banking,South,Delivered,9.0
+ORD0056,2025-03-07,CUST023,USB-C Cable,Electronics,2,299,10,Net Banking,Central,Returned,7.0
+ORD0044,2025-03-08,CUST055,Notebook Set,Stationery,3,249,0,Net Banking,North,Returned,8.0
+ORD0194,2025-03-12,CUST048,Running Shoes,Fashion,3,2799,0,Net Banking,North,Returned,8.0
+ORD0189,2025-03-12,CUST065,Water Bottle,Home & Kitchen,2,399,0,Net Banking,Central,Delivered,2.0
+ORD0135,2025-03-26,CUST015,Coffee Maker,Home & Kitchen,3,2499,10,Cash on Delivery,North,Delivered,6.0
+ORD0191,2025-03-26,CUST031,Running Shoes,Fashion,4,2799,0,Cash on Delivery,Central,Shipped,3.0
+ORD0124,2025-03-27,CUST008,Desk Lamp,Home & Kitchen,3,899,0,Debit Card,East,Delivered,6.0
+ORD0147,2025-03-31,CUST002,Coffee Maker,Home & Kitchen,1,2499,20,Debit Card,South,Delivered,3.0
+ORD0126,2025-03-31,CUST031,Headphones,Electronics,1,1999,15,Cash on Delivery,Central,Shipped,5.0
+ORD0134,2025-03-31,CUST047,Backpack,Accessories,2,1499,0,Net Banking,Central,Cancelled,
+ORD0048,2025-04-02,CUST035,Wireless Mouse,Electronics,3,599,10,Credit Card,North,Returned,4.0
+ORD0162,2025-04-03,CUST045,Wireless Mouse,Electronics,3,599,20,UPI,South,Delivered,6.0
+ORD0074,2025-04-04,CUST028,Desk Lamp,Home & Kitchen,1,899,5,Cash on Delivery,East,Shipped,3.0
+ORD0035,2025-04-06,CUST052,Keyboard,Electronics,1,1299,15,UPI,Central,Delivered,4.0
+ORD0027,2025-04-08,CUST046,Backpack,Accessories,1,1499,0,Cash on Delivery,West,Returned,7.0
+ORD0029,2025-04-08,CUST024,Water Bottle,Home & Kitchen,5,399,10,Debit Card,West,Delivered,7.0
+ORD0144,2025-04-08,CUST003,Coffee Maker,Home & Kitchen,1,2499,10,UPI,East,Delivered,4.0
+ORD0091,2025-04-09,CUST037,Headphones,Electronics,2,1999,20,UPI,South,Shipped,3.0
+ORD0176,2025-04-12,CUST023,Coffee Maker,Home & Kitchen,2,2499,15,Cash on Delivery,West,Delivered,2.0
+ORD0009,2025-04-18,CUST022,Notebook Set,Stationery,3,249,20,Net Banking,South,Returned,2.0
+ORD0033,2025-04-22,CUST008,Coffee Maker,Home & Kitchen,1,2499,15,Debit Card,North,Returned,9.0
+ORD0160,2025-04-25,CUST048,Desk Lamp,Home & Kitchen,1,899,5,UPI,East,Cancelled,
+ORD0161,2025-04-26,CUST004,Running Shoes,Fashion,4,2799,15,Net Banking,East,Cancelled,
+ORD0136,2025-04-26,CUST051,Headphones,Electronics,4,1999,15,UPI,East,Delivered,2.0
+ORD0060,2025-04-26,CUST032,Coffee Maker,Home & Kitchen,2,2499,0,Cash on Delivery,Central,Delivered,1.0
+ORD0113,2025-04-26,CUST064,Keyboard,Electronics,1,1299,10,Debit Card,Central,Delivered,3.0
+ORD0097,2025-04-26,CUST039,Running Shoes,Fashion,5,2799,10,Net Banking,West,Shipped,4.0
+ORD0092,2025-04-27,CUST017,Coffee Maker,Home & Kitchen,3,2499,0,Debit Card,North,Delivered,1.0
+ORD0127,2025-04-29,CUST033,Headphones,Electronics,4,1999,20,UPI,West,Delivered,8.0
+ORD0008,2025-04-30,CUST047,Keyboard,Electronics,1,1299,10,Credit Card,East,Delivered,8.0
+ORD0112,2025-05-03,CUST002,Running Shoes,Fashion,2,2799,5,Net Banking,West,Cancelled,
+ORD0087,2025-05-04,CUST031,Keyboard,Electronics,4,1299,10,Cash on Delivery,West,Cancelled,
+ORD0062,2025-05-05,CUST014,Backpack,Accessories,2,1499,20,Cash on Delivery,South,Returned,1.0
+ORD0040,2025-05-06,CUST039,Keyboard,Electronics,3,1299,5,Net Banking,Central,Delivered,8.0
+ORD0109,2025-05-10,CUST001,Notebook Set,Stationery,3,249,0,Net Banking,West,Shipped,5.0
+ORD0084,2025-05-18,CUST058,Running Shoes,Fashion,3,2799,0,Credit Card,West,Delivered,5.0
+ORD0067,2025-05-20,CUST011,Water Bottle,Home & Kitchen,3,399,5,Credit Card,South,Cancelled,
+ORD0131,2025-05-21,CUST064,Backpack,Accessories,1,1499,15,Debit Card,South,Returned,1.0
+ORD0004,2025-05-23,CUST044,Running Shoes,Fashion,1,2799,0,Debit Card,South,Returned,7.0
+ORD0116,2025-05-25,CUST063,Wireless Mouse,Electronics,3,599,15,Credit Card,West,Cancelled,
+ORD0159,2025-05-28,CUST065,Wireless Mouse,Electronics,5,599,5,Credit Card,South,Delivered,2.0
+ORD0172,2025-05-29,CUST022,Backpack,Accessories,1,1499,10,Net Banking,West,Delivered,6.0
+ORD0055,2025-06-03,CUST042,Keyboard,Electronics,5,1299,5,Cash on Delivery,East,Returned,7.0
+ORD0140,2025-06-05,CUST018,Wireless Mouse,Electronics,4,599,0,Cash on Delivery,West,Delivered,4.0
+ORD0090,2025-06-06,CUST041,Coffee Maker,Home & Kitchen,3,2499,0,UPI,Central,Delivered,4.0
+ORD0046,2025-06-07,CUST032,Wireless Mouse,Electronics,3,599,0,UPI,East,Delivered,4.0
+ORD0174,2025-06-08,CUST010,Backpack,Accessories,3,1499,0,Net Banking,North,Delivered,3.0
+ORD0152,2025-06-14,CUST036,Keyboard,Electronics,5,1299,0,Net Banking,Central,Delivered,3.0
+ORD0148,2025-06-15,CUST017,Running Shoes,Fashion,1,2799,0,Cash on Delivery,Central,Delivered,1.0
+ORD0169,2025-06-17,CUST056,Coffee Maker,Home & Kitchen,1,2499,0,Credit Card,South,Shipped,6.0
+ORD0146,2025-06-18,CUST019,Water Bottle,Home & Kitchen,2,399,15,Credit Card,Central,Delivered,5.0
+ORD0122,2025-06-18,CUST005,Keyboard,Electronics,5,1299,10,Net Banking,North,Delivered,8.0
+ORD0005,2025-06-22,CUST046,Water Bottle,Home & Kitchen,1,399,0,Debit Card,Central,Shipped,1.0
+ORD0072,2025-06-22,CUST017,Backpack,Accessories,4,1499,20,Net Banking,Central,Delivered,8.0
+ORD0076,2025-06-29,CUST004,Wireless Mouse,Electronics,2,599,20,Credit Card,South,Delivered,1.0
+ORD0186,2025-06-29,CUST017,Headphones,Electronics,3,1999,20,Net Banking,North,Returned,7.0
+ORD0132,2025-06-30,CUST018,Running Shoes,Fashion,2,2799,20,UPI,North,Delivered,5.0
+ORD0086,2025-07-01,CUST002,Water Bottle,Home & Kitchen,3,399,5,Net Banking,South,Delivered,5.0
+ORD0143,2025-07-05,CUST046,Water Bottle,Home & Kitchen,1,399,20,UPI,West,Delivered,9.0
+ORD0007,2025-07-05,CUST006,Running Shoes,Fashion,5,2799,0,Credit Card,East,Returned,2.0
+ORD0020,2025-07-05,CUST011,Keyboard,Electronics,3,1299,0,UPI,West,Delivered,4.0
+ORD0197,2025-07-11,CUST029,USB-C Cable,Electronics,2,299,10,UPI,East,Delivered,6.0
+ORD0075,2025-07-14,CUST061,Notebook Set,Stationery,3,249,10,UPI,Central,Delivered,2.0
+ORD0070,2025-07-14,CUST050,Running Shoes,Fashion,4,2799,0,Cash on Delivery,Central,Delivered,5.0
+ORD0130,2025-07-15,CUST038,Water Bottle,Home & Kitchen,5,399,5,Debit Card,North,Cancelled,
+ORD0068,2025-07-16,CUST054,Water Bottle,Home & Kitchen,2,399,20,Cash on Delivery,East,Delivered,2.0
+ORD0184,2025-07-18,CUST043,Coffee Maker,Home & Kitchen,4,2499,5,UPI,East,Returned,1.0
+ORD0032,2025-07-19,CUST063,Wireless Mouse,Electronics,3,599,10,Credit Card,South,Delivered,7.0
+ORD0073,2025-07-21,CUST011,Wireless Mouse,Electronics,5,599,15,Cash on Delivery,South,Returned,1.0
+ORD0051,2025-07-24,CUST034,USB-C Cable,Electronics,5,299,5,Credit Card,Central,Delivered,2.0
+ORD0057,2025-07-27,CUST027,Coffee Maker,Home & Kitchen,5,2499,0,Cash on Delivery,Central,Delivered,5.0
+ORD0047,2025-07-28,CUST021,USB-C Cable,Electronics,5,299,20,Credit Card,West,Delivered,4.0
+ORD0031,2025-07-28,CUST008,Headphones,Electronics,4,1999,10,Credit Card,West,Delivered,7.0
+ORD0108,2025-07-30,CUST005,Notebook Set,Stationery,4,249,5,Cash on Delivery,North,Returned,7.0
+ORD0155,2025-07-31,CUST013,Water Bottle,Home & Kitchen,3,399,10,Debit Card,West,Shipped,4.0
+ORD0114,2025-08-01,CUST019,Coffee Maker,Home & Kitchen,4,2499,10,Cash on Delivery,South,Delivered,8.0
+ORD0164,2025-08-03,CUST040,Backpack,Accessories,4,1499,5,Debit Card,Central,Delivered,6.0
+ORD0022,2025-08-05,CUST040,Running Shoes,Fashion,2,2799,15,Cash on Delivery,East,Returned,4.0
+ORD0002,2025-08-05,CUST030,Running Shoes,Fashion,1,2799,0,Net Banking,Central,Delivered,4.0
+ORD0065,2025-08-07,CUST058,USB-C Cable,Electronics,5,299,10,Debit Card,South,Delivered,8.0
+ORD0167,2025-08-09,CUST040,Notebook Set,Stationery,1,249,5,UPI,South,Returned,8.0
+ORD0154,2025-08-09,CUST028,Running Shoes,Fashion,1,2799,20,Cash on Delivery,West,Delivered,9.0
+ORD0125,2025-08-09,CUST053,Notebook Set,Stationery,2,249,0,Net Banking,South,Cancelled,
+ORD0157,2025-08-10,CUST017,Keyboard,Electronics,1,1299,20,Net Banking,North,Returned,6.0
+ORD0017,2025-08-11,CUST065,Coffee Maker,Home & Kitchen,2,2499,10,Credit Card,Central,Delivered,5.0
+ORD0171,2025-08-12,CUST055,Wireless Mouse,Electronics,1,599,10,Net Banking,West,Delivered,6.0
+ORD0133,2025-08-14,CUST012,Coffee Maker,Home & Kitchen,1,2499,15,Debit Card,East,Delivered,3.0
+ORD0193,2025-08-14,CUST054,Running Shoes,Fashion,4,2799,5,Credit Card,South,Shipped,5.0
+ORD0192,2025-08-18,CUST061,Coffee Maker,Home & Kitchen,2,2499,15,Credit Card,East,Delivered,5.0
+ORD0199,2025-08-18,CUST033,Desk Lamp,Home & Kitchen,5,899,0,Credit Card,South,Delivered,1.0
+ORD0100,2025-08-19,CUST030,Backpack,Accessories,5,1499,10,Debit Card,East,Delivered,1.0
+ORD0061,2025-08-22,CUST025,Keyboard,Electronics,4,1299,20,Cash on Delivery,West,Cancelled,
+ORD0010,2025-08-25,CUST029,Headphones,Electronics,4,1999,5,Debit Card,North,Returned,9.0
+ORD0064,2025-08-26,CUST041,Headphones,Electronics,5,1999,15,Cash on Delivery,Central,Cancelled,
+ORD0069,2025-08-27,CUST050,USB-C Cable,Electronics,4,299,0,Net Banking,North,Delivered,7.0
+ORD0094,2025-08-29,CUST007,Coffee Maker,Home & Kitchen,4,2499,10,Debit Card,West,Delivered,3.0
+ORD0106,2025-08-29,CUST024,Headphones,Electronics,5,1999,20,Net Banking,West,Shipped,3.0
+ORD0138,2025-08-30,CUST042,Water Bottle,Home & Kitchen,1,399,15,Net Banking,South,Cancelled,
+ORD0089,2025-08-31,CUST043,Notebook Set,Stationery,5,249,15,Debit Card,West,Delivered,7.0
+ORD0151,2025-09-03,CUST063,Wireless Mouse,Electronics,4,599,10,Cash on Delivery,North,Returned,2.0
+ORD0117,2025-09-05,CUST049,USB-C Cable,Electronics,3,299,5,Cash on Delivery,East,Cancelled,
+ORD0166,2025-09-06,CUST028,Backpack,Accessories,5,1499,10,Net Banking,North,Shipped,3.0
+ORD0043,2025-09-08,CUST036,USB-C Cable,Electronics,3,299,0,UPI,North,Delivered,7.0
+ORD0082,2025-09-08,CUST020,Backpack,Accessories,1,1499,10,Cash on Delivery,South,Delivered,8.0
+ORD0182,2025-09-14,CUST044,Desk Lamp,Home & Kitchen,2,899,0,UPI,Central,Shipped,1.0
+ORD0179,2025-09-17,CUST005,Notebook Set,Stationery,1,249,5,UPI,East,Shipped,4.0
+ORD0115,2025-09-18,CUST044,Running Shoes,Fashion,2,2799,0,Net Banking,East,Delivered,7.0
+ORD0014,2025-09-18,CUST020,Headphones,Electronics,4,1999,0,Credit Card,West,Delivered,2.0
+ORD0175,2025-09-19,CUST031,USB-C Cable,Electronics,2,299,5,UPI,South,Delivered,3.0
+ORD0023,2025-09-22,CUST009,Desk Lamp,Home & Kitchen,4,899,0,Debit Card,North,Delivered,4.0
+ORD0066,2025-09-24,CUST057,Coffee Maker,Home & Kitchen,4,2499,20,UPI,East,Delivered,5.0
+ORD0037,2025-09-25,CUST031,Running Shoes,Fashion,3,2799,5,Debit Card,West,Delivered,6.0
+ORD0021,2025-09-30,CUST022,Keyboard,Electronics,2,1299,0,Debit Card,Central,Returned,8.0
+ORD0081,2025-09-30,CUST065,Notebook Set,Stationery,4,249,20,Debit Card,North,Delivered,2.0
+ORD0170,2025-09-30,CUST046,Backpack,Accessories,2,1499,15,UPI,West,Cancelled,
+ORD0054,2025-10-03,CUST043,USB-C Cable,Electronics,2,299,5,Net Banking,East,Shipped,1.0
+ORD0026,2025-10-04,CUST061,Water Bottle,Home & Kitchen,2,399,20,Credit Card,West,Cancelled,
+ORD0019,2025-10-04,CUST042,Headphones,Electronics,5,1999,0,Cash on Delivery,North,Cancelled,
+ORD0104,2025-10-04,CUST056,USB-C Cable,Electronics,4,299,10,Debit Card,Central,Delivered,1.0
+ORD0111,2025-10-09,CUST063,Coffee Maker,Home & Kitchen,2,2499,5,UPI,North,Shipped,6.0
+ORD0093,2025-10-11,CUST014,Wireless Mouse,Electronics,3,599,20,UPI,Central,Delivered,8.0
+ORD0042,2025-10-11,CUST044,Keyboard,Electronics,2,1299,5,Credit Card,East,Delivered,4.0
+ORD0024,2025-10-11,CUST010,Running Shoes,Fashion,2,2799,15,UPI,South,Delivered,1.0
+ORD0181,2025-10-11,CUST025,Running Shoes,Fashion,1,2799,10,Debit Card,Central,Cancelled,
+ORD0185,2025-10-13,CUST043,Keyboard,Electronics,4,1299,5,UPI,Central,Delivered,3.0
+ORD0187,2025-10-14,CUST012,Coffee Maker,Home & Kitchen,4,2499,20,Cash on Delivery,Central,Delivered,3.0
+ORD0003,2025-10-15,CUST054,Wireless Mouse,Electronics,2,599,20,Credit Card,West,Returned,9.0
+ORD0158,2025-10-15,CUST053,Running Shoes,Fashion,5,2799,5,Debit Card,West,Returned,2.0
+ORD0013,2025-10-15,CUST052,Water Bottle,Home & Kitchen,5,399,5,Debit Card,South,Returned,7.0
+ORD0163,2025-10-17,CUST012,Headphones,Electronics,4,1999,0,Net Banking,South,Delivered,1.0
+ORD0103,2025-10-19,CUST039,Running Shoes,Fashion,3,2799,10,Cash on Delivery,East,Delivered,8.0
+ORD0098,2025-10-19,CUST013,Coffee Maker,Home & Kitchen,5,2499,0,Credit Card,South,Cancelled,
+ORD0036,2025-10-24,CUST011,Water Bottle,Home & Kitchen,5,399,0,Cash on Delivery,Central,Cancelled,
+ORD0177,2025-10-24,CUST042,Running Shoes,Fashion,4,2799,20,Debit Card,South,Cancelled,
+ORD0034,2025-10-27,CUST021,Wireless Mouse,Electronics,4,599,15,UPI,Central,Cancelled,
+ORD0120,2025-10-30,CUST059,USB-C Cable,Electronics,3,299,0,UPI,South,Shipped,1.0
+ORD0168,2025-11-03,CUST028,Backpack,Accessories,1,1499,0,Credit Card,East,Delivered,5.0
+ORD0071,2025-11-05,CUST056,USB-C Cable,Electronics,2,299,10,Cash on Delivery,North,Delivered,5.0
+ORD0200,2025-11-08,CUST031,USB-C Cable,Electronics,5,299,10,Debit Card,North,Delivered,5.0
+ORD0085,2025-11-09,CUST042,Running Shoes,Fashion,4,2799,5,Credit Card,West,Delivered,8.0
+ORD0150,2025-11-11,CUST039,Water Bottle,Home & Kitchen,1,399,20,Cash on Delivery,North,Returned,9.0
+ORD0142,2025-11-12,CUST028,Desk Lamp,Home & Kitchen,4,899,5,Cash on Delivery,West,Delivered,6.0
+ORD0077,2025-11-15,CUST015,Wireless Mouse,Electronics,2,599,0,Net Banking,South,Delivered,8.0
+ORD0018,2025-11-17,CUST026,Keyboard,Electronics,3,1299,20,Credit Card,East,Cancelled,
+ORD0123,2025-11-20,CUST056,Water Bottle,Home & Kitchen,3,399,0,UPI,North,Returned,2.0
+ORD0139,2025-11-22,CUST015,Keyboard,Electronics,4,1299,20,Credit Card,North,Delivered,7.0
+ORD0102,2025-11-28,CUST008,Water Bottle,Home & Kitchen,2,399,5,Credit Card,East,Delivered,2.0
+ORD0198,2025-11-29,CUST037,Keyboard,Electronics,3,1299,0,Cash on Delivery,South,Delivered,1.0
+ORD0083,2025-11-30,CUST062,USB-C Cable,Electronics,3,299,15,Cash on Delivery,West,Cancelled,
+ORD0012,2025-12-02,CUST019,Water Bottle,Home & Kitchen,4,399,10,Debit Card,South,Returned,8.0
+ORD0058,2025-12-02,CUST028,Running Shoes,Fashion,3,2799,10,Net Banking,West,Shipped,4.0
+ORD0121,2025-12-02,CUST044,Backpack,Accessories,2,1499,0,Net Banking,West,Shipped,3.0
+ORD0059,2025-12-04,CUST043,Headphones,Electronics,1,1999,5,UPI,South,Cancelled,
+ORD0099,2025-12-05,CUST010,Coffee Maker,Home & Kitchen,1,2499,0,Credit Card,North,Delivered,3.0
+ORD0190,2025-12-05,CUST020,Wireless Mouse,Electronics,3,599,15,Credit Card,South,Delivered,7.0
+ORD0156,2025-12-07,CUST009,Notebook Set,Stationery,3,249,5,UPI,North,Delivered,8.0
+ORD0041,2025-12-08,CUST018,Wireless Mouse,Electronics,5,599,5,Debit Card,North,Returned,2.0
+ORD0141,2025-12-10,CUST020,Notebook Set,Stationery,5,249,10,Cash on Delivery,North,Cancelled,
+ORD0038,2025-12-10,CUST002,Headphones,Electronics,3,1999,10,Cash on Delivery,Central,Delivered,2.0
+ORD0128,2025-12-13,CUST045,Coffee Maker,Home & Kitchen,5,2499,0,Net Banking,East,Delivered,8.0
+ORD0080,2025-12-20,CUST016,Running Shoes,Fashion,2,2799,0,Net Banking,North,Returned,5.0
+ORD0129,2025-12-20,CUST050,Backpack,Accessories,3,1499,10,Cash on Delivery,North,Delivered,4.0
+ORD0063,2025-12-23,CUST032,Headphones,Electronics,5,1999,10,UPI,West,Delivered,9.0
+ORD0118,2025-12-24,CUST053,Water Bottle,Home & Kitchen,2,399,15,UPI,East,Shipped,2.0
+ORD0078,2025-12-25,CUST021,Desk Lamp,Home & Kitchen,3,899,5,Debit Card,North,Delivered,2.0
+ORD0119,2025-12-28,CUST064,Desk Lamp,Home & Kitchen,4,899,10,UPI,South,Returned,3.0
+ORD0153,2025-12-31,CUST038,USB-C Cable,Electronics,3,299,10,Cash on Delivery,Central,Cancelled,
